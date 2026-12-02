@@ -7,8 +7,7 @@ public record AuthInfoDTO(
     @JsonProperty("token_type") String tokenType,
     @JsonProperty("access_token") String accessToken,
     @JsonProperty("refresh_token") String refreshToken,
-    @JsonProperty("expires_in")
-    Long expiresIn,
+    @JsonProperty("expires_in") Long expiresIn,
     String scope
 ) {
     public AuthInfoDTO(OauthInfo oauthInfo) {

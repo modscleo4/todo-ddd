@@ -2,7 +2,6 @@ package br.dev.modscleo4.todo.application.profile;
 
 import br.dev.modscleo4.todo.domain.profile.Profile;
 import br.dev.modscleo4.todo.domain.profile.ProfileAlreadyExistsException;
-import br.dev.modscleo4.todo.domain.profile.ProfileNotFoundException;
 import br.dev.modscleo4.todo.domain.profile.ProfileRepository;
 import br.dev.modscleo4.todo.domain.profile.ProfileServicePort;
 import br.dev.modscleo4.todo.domain.user.User;
